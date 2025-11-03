@@ -1,0 +1,38 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.container{
+    background-color: red;
+    width:40vw;
+    height:30vh;
+}
+.box{
+    background-color:yellow;
+    width:5vw;
+    height:4vh;
+    /* transition-property: all;
+    transition-duration: 3s;
+    transition-timing-function: ease-in-out;
+    transition-delay: 1s; */
+    animation: myanimation;
+    animation-duration: 4s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-delay: 2s
+}
+/* .translate{
+    transform: translateX(10vw) translateY(10vh);
+    background-color: green;
+    
+} */
+
+@keyframes myanimation{
+    from{
+         transform: translateX(50px);
+    }
+    to{
+        transform: translateX(500px);
+    }
+}
